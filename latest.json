@@ -1,12 +1,12 @@
 {
   "applicationId": "com.arigo.glucose",
-  "versionCode": 46,
-  "versionName": "1.10.18",
-  "releasedAt": "2026-12-22T17:49:46Z",
+  "versionCode": 47,
+  "versionName": "1.10.19",
+  "releasedAt": "2026-12-22T18:04:42Z",
   "minSdk": 26,
-  "sha256": "205bbe968630d28e24f956d91c37c9ae9bf03d4e8091b6f0fccb7415103d7c2e",
+  "sha256": "8e837b9402b294e9d44336fa1288ad1642e577f580863707748ea22c7a6d6a42",
   "signingCertSha256": "2f14cfabfe6b45d9dd711ca7009bbbbdb9b57df5c5137e0472a381138073c022",
-  "apkUrl": "https://github.com/alexandertykai/AriGlucose-Releases/releases/download/v1.10.18-46/AriGlucose-1.10.18.apk",
-  "commit": "d72ed8b",
-  "changelogRu": "Исправлен расчёт базального инсулина по профилю Nightscout (учтён Profile Switch, добавлена суточная сумма Σ ЕД)"
+  "apkUrl": "https://github.com/alexandertykai/AriGlucose-Releases/releases/download/v1.10.19-47/AriGlucose-1.10.19.apk",
+  "commit": "5fd728a",
+  "changelogRu": "Улучшен дизайн и чёткость циферблата Mi Band 4: 8x Lanczos3 шрифты (Inter/Roboto), плавная SDF-дуга с закруглёнными концами и сбалансированный вертикальный макет"
 }
