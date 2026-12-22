@@ -1,0 +1,12 @@
+{
+  "applicationId": "com.arigo.glucose",
+  "versionCode": 41,
+  "versionName": "1.10.13",
+  "releasedAt": "2026-12-22T15:20:00Z",
+  "minSdk": 26,
+  "sha256": "39cc7bdaa5c3db2350283ecf089bfb2ebb8204b046d97ad06b4a250630b3df2a",
+  "signingCertSha256": "2f14cfabfe6b45d9dd711ca7009bbbbdb9b57df5c5137e0472a381138073c022",
+  "apkUrl": "https://github.com/alexandertykai/AriGlucose-Releases/releases/download/v1.10.13-41/AriGlucose-1.10.13.apk",
+  "commit": "896763f",
+  "changelogRu": "Добавлена встроенная проверка и установка обновлений."
+}
