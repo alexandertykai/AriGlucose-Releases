@@ -1,12 +1,12 @@
 {
   "applicationId": "com.arigo.glucose",
-  "versionCode": 42,
-  "versionName": "1.10.14",
-  "releasedAt": "2026-12-22T15:52:08Z",
+  "versionCode": 43,
+  "versionName": "1.10.15",
+  "releasedAt": "2026-12-22T16:51:04Z",
   "minSdk": 26,
-  "sha256": "2f81f10b0373f85823291879000392f150356ce6024c1f89db9fc2c9b653d4f0",
+  "sha256": "c874692acfbf82de75741336bfe7de0b27a4367eeed205229af502eb4c33f7d7",
   "signingCertSha256": "2f14cfabfe6b45d9dd711ca7009bbbbdb9b57df5c5137e0472a381138073c022",
-  "apkUrl": "https://github.com/alexandertykai/AriGlucose-Releases/releases/download/v1.10.14-42/AriGlucose-1.10.14.apk",
-  "commit": "695f7cf",
-  "changelogRu": "3 тёмно-серые темы оформления, круговой выбор цвета, отключение сетки графика и встроенное обновление"
+  "apkUrl": "https://github.com/alexandertykai/AriGlucose-Releases/releases/download/v1.10.15-43/AriGlucose-1.10.15.apk",
+  "commit": "85ec34f",
+  "changelogRu": "Исправлена проверка подписи APK на Android 10 (API 29 / MIUI 12), добавлена схема v3 и подробная диагностика"
 }
