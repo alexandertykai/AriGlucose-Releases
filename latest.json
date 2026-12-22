@@ -1,12 +1,12 @@
 {
   "applicationId": "com.arigo.glucose",
-  "versionCode": 44,
-  "versionName": "1.10.16",
-  "releasedAt": "2026-12-22T17:00:05Z",
+  "versionCode": 45,
+  "versionName": "1.10.17",
+  "releasedAt": "2026-12-22T17:27:28Z",
   "minSdk": 26,
-  "sha256": "c49b7d2e6fbd765d24bff675b612b3640efc6fd11665350d7ede2aa7314a0a12",
+  "sha256": "de7c2200678ff4fd8d938057e2fae16f2d715a6481122379f992b32a7d5cbfbf",
   "signingCertSha256": "2f14cfabfe6b45d9dd711ca7009bbbbdb9b57df5c5137e0472a381138073c022",
-  "apkUrl": "https://github.com/alexandertykai/AriGlucose-Releases/releases/download/v1.10.16-44/AriGlucose-1.10.16.apk",
-  "commit": "b9c90e1",
-  "changelogRu": "Новый циферблат Mi Band 4 с кольцом статуса, увеличенными шагами, часами и датой, без полоски и слова Замер"
+  "apkUrl": "https://github.com/alexandertykai/AriGlucose-Releases/releases/download/v1.10.17-45/AriGlucose-1.10.17.apk",
+  "commit": "f4c51f8",
+  "changelogRu": "Циферблат Mi Band 4 Вариант 2: жёлтая дуга-шкала, крупная жирная глюкоза, сокращённая дата и единый крупный верхний ряд"
 }
