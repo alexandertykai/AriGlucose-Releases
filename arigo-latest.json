@@ -1,12 +1,12 @@
 {
   "applicationId": "com.familylocation.personal",
-  "versionCode": 27,
-  "versionName": "0.11.11",
-  "releasedAt": "2026-12-22T19:42:07Z",
+  "versionCode": 28,
+  "versionName": "0.11.12",
+  "releasedAt": "2026-12-22T19:54:41Z",
   "minSdk": 26,
-  "sha256": "eafc5a0eb794d9de0239fd8c57457ec3bb8a80b21d39d2623e939c2a44602b76",
+  "sha256": "bd55f56a2c3faafa2d4f1f65c324cdbc3facf32ff93edc165ed3165891e7d7fd",
   "signingCertSha256": "2f14cfabfe6b45d9dd711ca7009bbbbdb9b57df5c5137e0472a381138073c022",
-  "apkUrl": "https://github.com/alexandertykai/AriGlucose-Releases/releases/download/arigo-v0.11.11-27/AriGo-0.11.11.apk",
-  "commit": "local",
-  "changelogRu": "Исправлена сверка ID датчика Ottai/JugglucoNG с точной диагностикой и добавлено встроенное обновление приложения"
+  "apkUrl": "https://github.com/alexandertykai/AriGlucose-Releases/releases/download/arigo-v0.11.12-28/AriGo-0.11.12.apk",
+  "commit": "68901eb",
+  "changelogRu": "Исправлена сверка ID датчика Ottai/JugglucoNG (12 vs 11 символов) и улучшена диагностика"
 }
