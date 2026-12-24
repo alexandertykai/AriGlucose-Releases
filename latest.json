@@ -1,12 +1,12 @@
 {
   "applicationId": "com.arigo.glucose",
-  "versionCode": 48,
-  "versionName": "1.10.20",
-  "releasedAt": "2026-12-24T06:18:08Z",
+  "versionCode": 49,
+  "versionName": "1.10.21",
+  "releasedAt": "2026-12-24T06:54:53Z",
   "minSdk": 26,
-  "sha256": "c6ced28d5dd0c141bb628cc431a5ec781da80ed8c675850b01f212b08c009a53",
+  "sha256": "de9ec940ed69e8d4f9b2888fe50e01172ba6a94e0adca340c43d8ad301a4a50c",
   "signingCertSha256": "2f14cfabfe6b45d9dd711ca7009bbbbdb9b57df5c5137e0472a381138073c022",
-  "apkUrl": "https://github.com/alexandertykai/AriGlucose-Releases/releases/download/v1.10.20-48/AriGlucose-1.10.20.apk",
-  "commit": "fbf15af",
-  "changelogRu": "Mi Band 4: добавлены настройка «поднятие запястья» и пересылка уведомлений из Telegram и других приложений"
+  "apkUrl": "https://github.com/alexandertykai/AriGlucose-Releases/releases/download/v1.10.21-49/AriGlucose-1.10.21.apk",
+  "commit": "c034d8f",
+  "changelogRu": "Mi Band 4: входящие/пропущенные звонки, звонки Telegram/WhatsApp, вибрация и остановка вызова, 5 переключателей. Единая кастомизация цветов цифры/стрелки/дельты и свечения. Двухступенчатый срок датчика (14 дн. -> фактический срок). Батарея телефона ребёнка перенесена в «Помпа и датчик». Новый ввод и график углеводов (золотой колосок, «Буфус · 4 г», «Полбуфуса · 2 г», редактирование/удаление, Nightscout carbs, раздельные настройки дня/ночи)."
 }
