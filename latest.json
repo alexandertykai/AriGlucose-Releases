@@ -1,12 +1,12 @@
 {
   "applicationId": "com.arigo.glucose",
-  "versionCode": 50,
-  "versionName": "1.10.22",
-  "releasedAt": "2026-12-24T08:49:54Z",
+  "versionCode": 51,
+  "versionName": "1.10.23",
+  "releasedAt": "2026-12-24T11:42:05Z",
   "minSdk": 26,
-  "sha256": "36ef0ac8d4e7be3f515fb53cb113062f213845b524b441a978f09502e389658b",
+  "sha256": "f35c8ebf09590129c0c3b87b9d4132634c821f75686c53d46f41f377a43d5ec6",
   "signingCertSha256": "2f14cfabfe6b45d9dd711ca7009bbbbdb9b57df5c5137e0472a381138073c022",
-  "apkUrl": "https://github.com/alexandertykai/AriGlucose-Releases/releases/download/v1.10.22-50/AriGlucose-1.10.22.apk",
-  "commit": "4642e34",
-  "changelogRu": "Mi Band 4: переход уведомлений на нативный chunked-протокол (исправлены перекрытие иконки, артефакты и обрезание текста), поддержка MessagingStyle, очистка эмодзи и перенос по словам, добавлен Bitrix24 и выбор других приложений, настраиваемые профили вибрации (интенсивность, длительность, характер) с кнопкой проверки."
+  "apkUrl": "https://github.com/alexandertykai/AriGlucose-Releases/releases/download/v1.10.23-51/AriGlucose-1.10.23.apk",
+  "commit": "731b61f",
+  "changelogRu": "Mi Band 4: независимые тревоги высокой и низкой глюкозы с отдельными профилями вибрации и приоритетом. Двусторонняя Firebase-синхронизация углеводов (офлайн-очередь, редактирование, удаление; требуется деплой обновлённых правил RTDB). Колосок углеводов в меню подчиняется общему цвету иконок (график — независимо). Исправлена ложная вибрация при исходящих звонках."
 }
