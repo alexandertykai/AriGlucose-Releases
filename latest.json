@@ -1,12 +1,12 @@
 {
   "applicationId": "com.arigo.glucose",
-  "versionCode": 51,
-  "versionName": "1.10.23",
-  "releasedAt": "2026-12-24T11:42:05Z",
+  "versionCode": 52,
+  "versionName": "1.10.24",
+  "releasedAt": "2026-12-28T10:03:00Z",
   "minSdk": 26,
-  "sha256": "f35c8ebf09590129c0c3b87b9d4132634c821f75686c53d46f41f377a43d5ec6",
+  "sha256": "ccc704653f75830d62270218132bc3c5a76247413483906ca1ebc45e489ed8b4",
   "signingCertSha256": "2f14cfabfe6b45d9dd711ca7009bbbbdb9b57df5c5137e0472a381138073c022",
-  "apkUrl": "https://github.com/alexandertykai/AriGlucose-Releases/releases/download/v1.10.23-51/AriGlucose-1.10.23.apk",
-  "commit": "731b61f",
-  "changelogRu": "Mi Band 4: независимые тревоги высокой и низкой глюкозы с отдельными профилями вибрации и приоритетом. Двусторонняя Firebase-синхронизация углеводов (офлайн-очередь, редактирование, удаление; требуется деплой обновлённых правил RTDB). Колосок углеводов в меню подчиняется общему цвету иконок (график — независимо). Исправлена ложная вибрация при исходящих звонках."
+  "apkUrl": "https://github.com/alexandertykai/AriGlucose-Releases/releases/download/v1.10.24-52/AriGlucose-1.10.24.apk",
+  "commit": "279d8c5",
+  "changelogRu": "Быстрый mute звука и вибрации тревоги кнопками громкости (без закрытия тревоги и смены громкости), автоповорот fullUser для Xiaomi/MIUI/HyperOS, реорганизация настроек в 5 разделов (Тревоги, Уведомления, Кастомизация, Умные часы, Дополнительно), закрытие настроек только кнопкой «Готово»."
 }
