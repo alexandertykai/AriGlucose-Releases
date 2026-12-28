@@ -1,12 +1,12 @@
 {
   "applicationId": "com.arigo.glucose",
-  "versionCode": 53,
-  "versionName": "1.10.25",
-  "releasedAt": "2026-12-28T11:53:31Z",
+  "versionCode": 54,
+  "versionName": "1.10.26",
+  "releasedAt": "2026-12-28T20:18:37Z",
   "minSdk": 26,
-  "sha256": "c574c3d81f1583d2c9e840e841d951eb4d1bd85533d1ed845e6f5d3898451af0",
+  "sha256": "09ec5d1af4aeff92249f0de21630924e000957dee519458c086e8a0940299903",
   "signingCertSha256": "2f14cfabfe6b45d9dd711ca7009bbbbdb9b57df5c5137e0472a381138073c022",
-  "apkUrl": "https://github.com/alexandertykai/AriGlucose-Releases/releases/download/v1.10.25-53/AriGlucose-1.10.25.apk",
-  "commit": "cc74818",
-  "changelogRu": "Оптимизация энергопотребления Android: прогрессивный backoff переподключения Mi Band 4 (до 5 мин) и защита от сброса уведомлениями, точный таймаут WakeLock яркости, редкие idle-пробуждения служб мониторинга/помпы/архива в фоне без задержки показаний и тревог, тик UI по минуте и переиспользование Path на графике."
+  "apkUrl": "https://github.com/alexandertykai/AriGlucose-Releases/releases/download/v1.10.26-54/AriGlucose-1.10.26.apk",
+  "commit": "4a80587",
+  "changelogRu": "Исправлены обновление базы после восстановления связи, выбор текущего интервала профиля и возврат к обычной базе. Показатель и суточное расписание используют одни и те же данные. Сохранён энергосберегающий режим."
 }
