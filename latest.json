@@ -1,12 +1,12 @@
 {
   "applicationId": "com.arigo.glucose",
-  "versionCode": 52,
-  "versionName": "1.10.24",
-  "releasedAt": "2026-12-28T10:03:00Z",
+  "versionCode": 53,
+  "versionName": "1.10.25",
+  "releasedAt": "2026-12-28T11:53:31Z",
   "minSdk": 26,
-  "sha256": "ccc704653f75830d62270218132bc3c5a76247413483906ca1ebc45e489ed8b4",
+  "sha256": "c574c3d81f1583d2c9e840e841d951eb4d1bd85533d1ed845e6f5d3898451af0",
   "signingCertSha256": "2f14cfabfe6b45d9dd711ca7009bbbbdb9b57df5c5137e0472a381138073c022",
-  "apkUrl": "https://github.com/alexandertykai/AriGlucose-Releases/releases/download/v1.10.24-52/AriGlucose-1.10.24.apk",
-  "commit": "279d8c5",
-  "changelogRu": "Быстрый mute звука и вибрации тревоги кнопками громкости (без закрытия тревоги и смены громкости), автоповорот fullUser для Xiaomi/MIUI/HyperOS, реорганизация настроек в 5 разделов (Тревоги, Уведомления, Кастомизация, Умные часы, Дополнительно), закрытие настроек только кнопкой «Готово»."
+  "apkUrl": "https://github.com/alexandertykai/AriGlucose-Releases/releases/download/v1.10.25-53/AriGlucose-1.10.25.apk",
+  "commit": "cc74818",
+  "changelogRu": "Оптимизация энергопотребления Android: прогрессивный backoff переподключения Mi Band 4 (до 5 мин) и защита от сброса уведомлениями, точный таймаут WakeLock яркости, редкие idle-пробуждения служб мониторинга/помпы/архива в фоне без задержки показаний и тревог, тик UI по минуте и переиспользование Path на графике."
 }
