@@ -1,12 +1,12 @@
 {
   "applicationId": "com.arigo.glucose",
-  "versionCode": 56,
-  "versionName": "1.10.28",
-  "releasedAt": "2026-12-29T09:34:52Z",
+  "versionCode": 57,
+  "versionName": "1.10.29",
+  "releasedAt": "2026-12-29T09:45:24Z",
   "minSdk": 26,
-  "sha256": "befa1981408200783d6be0d03d9dfe489af2990c398b6ac7c035cc1c6753ea8b",
+  "sha256": "d8c0bd0021f2125b9d1cbfa482650d6d2c28113b5ab5554b31148ced4bef13b4",
   "signingCertSha256": "2f14cfabfe6b45d9dd711ca7009bbbbdb9b57df5c5137e0472a381138073c022",
-  "apkUrl": "https://github.com/alexandertykai/AriGlucose-Releases/releases/download/v1.10.28-56/AriGlucose-1.10.28.apk",
-  "commit": "6508328",
-  "changelogRu": "Доп. защита от дублей углеводов в Nightscout и AndroidAPS: поиск существующей записи по identifier перед POST (при тайм-аутах ответа) и блокировка конкурентной отправки (carbUploadMutex). Запись по-прежнему строго ограничена Carb Correction без инсулина, базы и профиля."
+  "apkUrl": "https://github.com/alexandertykai/AriGlucose-Releases/releases/download/v1.10.29-57/AriGlucose-1.10.29.apk",
+  "commit": "57ce3fd",
+  "changelogRu": "Срочный хотфикс вылета при запуске после 1.10.27/1.10.28: безопасное чтение старых записей углеводов (RawCarbEntry) без NullPointerException в Gson. Все настройки, подключения и записи углеводов сохраняются."
 }
