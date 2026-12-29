@@ -1,12 +1,12 @@
 {
   "applicationId": "com.arigo.glucose",
-  "versionCode": 55,
-  "versionName": "1.10.27",
-  "releasedAt": "2026-12-29T09:29:08Z",
+  "versionCode": 56,
+  "versionName": "1.10.28",
+  "releasedAt": "2026-12-29T09:34:52Z",
   "minSdk": 26,
-  "sha256": "8519fb478593faa9da2a9a49913ebf0edb093fee9da1b9bb2c8b7c6474619d30",
+  "sha256": "befa1981408200783d6be0d03d9dfe489af2990c398b6ac7c035cc1c6753ea8b",
   "signingCertSha256": "2f14cfabfe6b45d9dd711ca7009bbbbdb9b57df5c5137e0472a381138073c022",
-  "apkUrl": "https://github.com/alexandertykai/AriGlucose-Releases/releases/download/v1.10.27-55/AriGlucose-1.10.27.apk",
-  "commit": "d9fe80c",
-  "changelogRu": "Опциональная запись ТОЛЬКО углеводов (Carb Correction) напрямую в Nightscout (выкл. по умолчанию). Инсулин, база, временный базал и профиль заблокированы жёсткой проверкой полей. Офлайн-очередь, удаление по проверенному _id и защита от дублей на графике."
+  "apkUrl": "https://github.com/alexandertykai/AriGlucose-Releases/releases/download/v1.10.28-56/AriGlucose-1.10.28.apk",
+  "commit": "6508328",
+  "changelogRu": "Доп. защита от дублей углеводов в Nightscout и AndroidAPS: поиск существующей записи по identifier перед POST (при тайм-аутах ответа) и блокировка конкурентной отправки (carbUploadMutex). Запись по-прежнему строго ограничена Carb Correction без инсулина, базы и профиля."
 }
