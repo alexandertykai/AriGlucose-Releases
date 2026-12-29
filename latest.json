@@ -1,12 +1,12 @@
 {
   "applicationId": "com.arigo.glucose",
-  "versionCode": 57,
-  "versionName": "1.10.29",
-  "releasedAt": "2026-12-29T09:45:24Z",
+  "versionCode": 58,
+  "versionName": "1.10.30",
+  "releasedAt": "2026-12-29T10:11:30Z",
   "minSdk": 26,
-  "sha256": "d8c0bd0021f2125b9d1cbfa482650d6d2c28113b5ab5554b31148ced4bef13b4",
+  "sha256": "6428a158a86c10ef2b098fb49457171853c9efaae9e0fd5809198ea2768a0ee5",
   "signingCertSha256": "2f14cfabfe6b45d9dd711ca7009bbbbdb9b57df5c5137e0472a381138073c022",
-  "apkUrl": "https://github.com/alexandertykai/AriGlucose-Releases/releases/download/v1.10.29-57/AriGlucose-1.10.29.apk",
-  "commit": "57ce3fd",
-  "changelogRu": "Срочный хотфикс вылета при запуске после 1.10.27/1.10.28: безопасное чтение старых записей углеводов (RawCarbEntry) без NullPointerException в Gson. Все настройки, подключения и записи углеводов сохраняются."
+  "apkUrl": "https://github.com/alexandertykai/AriGlucose-Releases/releases/download/v1.10.30-58/AriGlucose-1.10.30.apk",
+  "commit": "6321c60",
+  "changelogRu": "Mi Band 4: 4 сменных циферблата (Классика, Панель, Карточка с автоконтрастом, Динамика с реальным 60-мин графиком), перегенерированный шрифтовой атлас 8× SS, экран выбора 2×2 с реальным HMDIAL-предпросмотром в настройках, сохранение текущего циферблата при обновлении и снижение минимального порога заряда браслета для передачи циферблата с 30% до 5% (без разрыва связи для уведомлений и тревог, с автовозобновлением при ≥5%)."
 }
