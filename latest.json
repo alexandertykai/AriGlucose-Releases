@@ -1,12 +1,12 @@
 {
   "applicationId": "com.arigo.glucose",
-  "versionCode": 54,
-  "versionName": "1.10.26",
-  "releasedAt": "2026-12-28T20:18:37Z",
+  "versionCode": 55,
+  "versionName": "1.10.27",
+  "releasedAt": "2026-12-29T09:29:08Z",
   "minSdk": 26,
-  "sha256": "09ec5d1af4aeff92249f0de21630924e000957dee519458c086e8a0940299903",
+  "sha256": "8519fb478593faa9da2a9a49913ebf0edb093fee9da1b9bb2c8b7c6474619d30",
   "signingCertSha256": "2f14cfabfe6b45d9dd711ca7009bbbbdb9b57df5c5137e0472a381138073c022",
-  "apkUrl": "https://github.com/alexandertykai/AriGlucose-Releases/releases/download/v1.10.26-54/AriGlucose-1.10.26.apk",
-  "commit": "4a80587",
-  "changelogRu": "Исправлены обновление базы после восстановления связи, выбор текущего интервала профиля и возврат к обычной базе. Показатель и суточное расписание используют одни и те же данные. Сохранён энергосберегающий режим."
+  "apkUrl": "https://github.com/alexandertykai/AriGlucose-Releases/releases/download/v1.10.27-55/AriGlucose-1.10.27.apk",
+  "commit": "d9fe80c",
+  "changelogRu": "Опциональная запись ТОЛЬКО углеводов (Carb Correction) напрямую в Nightscout (выкл. по умолчанию). Инсулин, база, временный базал и профиль заблокированы жёсткой проверкой полей. Офлайн-очередь, удаление по проверенному _id и защита от дублей на графике."
 }
