@@ -1,12 +1,12 @@
 {
   "applicationId": "com.arigo.glucose",
-  "versionCode": 62,
-  "versionName": "1.10.34",
-  "releasedAt": "2026-12-29T19:44:03Z",
+  "versionCode": 64,
+  "versionName": "1.10.35",
+  "releasedAt": "2026-12-30T12:06:47Z",
   "minSdk": 26,
-  "sha256": "2f24747c731349c4cb8f8aaa4cb41e98ceda47f2e3e079b890cb02022afdfbbe",
+  "sha256": "0dfed39c0b05be23af3ddaa9d1b2f79ee94a4ee193b0f892c286f5e4a08dfb4a",
   "signingCertSha256": "2f14cfabfe6b45d9dd711ca7009bbbbdb9b57df5c5137e0472a381138073c022",
-  "apkUrl": "https://github.com/alexandertykai/AriGlucose-Releases/releases/download/v1.10.34-62/AriGlucose-1.10.34.apk",
-  "commit": "028e17e",
-  "changelogRu": "Добавлена скруглённая подложка под блок глюкозы (в стиле панелей иконок и графика) с одинаковыми отступами везде (10 dp по краям, 8 dp между панелями в вертикальном и горизонтальном режимах). В окне тревоги интервалы задержки изменены на 5, 10, 30 и 60 мин с равномерными отступами 8 dp между кнопками. Тема «Тёмный океан» установлена темой по умолчанию для новых установок (ранее сохранённый выбор пользователей сохраняется)."
+  "apkUrl": "https://github.com/alexandertykai/AriGlucose-Releases/releases/download/v1.10.35-64/AriGlucose-1.10.35.apk",
+  "commit": "db0b0e7",
+  "changelogRu": "Mi Band 4: исправлено зависание «Подключение к Mi Band 4…» и бейджа «Выкл.» после отключения или конфликта с Zepp; добавлена кнопка «Переподключить браслет» со сбросом BLE-сессии и GATT-кеша; авто-сброс кеша при ошибке Bluetooth 133; добавлена проверка пакета Zepp."
 }
